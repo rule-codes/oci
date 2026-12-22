@@ -1,3 +1,30 @@
 # oci
 
-Shared root namespace for Open Container Initiative specifications. It declares `OCI` and nothing else. Specification packages such as oci-image and oci-distribution extend it (`OCI.Image`, `OCI.Distribution`).
+Use this package when you write a package for an Open Container Initiative specification and need the shared OCI namespace to put it in.
+
+Class: standard.
+
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/oci", branch: "main")`
+- `.product(name: "OCI", package: "oci")`
+
+## Products
+
+- `OCI` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### OCI
+
+- `OCI` (enum)
