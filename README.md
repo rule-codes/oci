@@ -1,4 +1,4 @@
-# oci
+# oci-publications
 
 Use this package when you write a package for an Open Container Initiative specification and need the shared OCI namespace to put it in.
 
@@ -8,8 +8,8 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 ## Install
 
-- `.package(url: "https://github.com/rule-codes/oci", branch: "main")`
-- `.product(name: "OCI", package: "oci")`
+- `.package(url: "https://github.com/rule-codes/oci-publications", branch: "main")`
+- `.product(name: "OCI", package: "oci-publications")`
 
 ## Products
 
